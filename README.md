@@ -9,7 +9,7 @@ OSM‑Phone is a modular, open-source Smartphone designed to put at end to the c
 
 # OS Previews:
 
-[Alternix:](https://github.com/DansDesigns/Alternix)
+[Alternix:](https://github.com/DansDesigns/AlternixOS)
 ![Alternix](https://github.com/DansDesigns/OSM-Phone/blob/main/OS%20Concepts/Alternix_Mobile.png)
 [WOSP-OS:](https://github.com/DansDesigns/WOSP-OS)
 ![WOSP_Preview](https://github.com/DansDesigns/OSM-Phone/blob/main/OS%20Concepts/WOSP_Preview.png)
